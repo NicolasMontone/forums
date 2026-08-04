@@ -88,7 +88,7 @@ export default async function Home() {
   return (
     <>
       <Container>
-        <Title underline>JB is a 🪐</Title>
+        <Title underline>JB is a 🪐🪐🪐🪐🪐🪐</Title>
         <Subtitle className="mt-0.5">
           Ask any GitHub repo a question. Get source-backed answers from a
           frontier LLM.
