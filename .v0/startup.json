@@ -1,0 +1,16 @@
+{
+  "$schema": "https://v0.dev/schemas/startup.schema.json",
+  "version": 1,
+  "start": {
+    "cwd": "apps/web",
+    "command": [
+      "bun",
+      "run",
+      "next",
+      "dev",
+      "--port",
+      "3000"
+    ]
+  },
+  "port": 3000
+}
